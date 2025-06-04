@@ -4,16 +4,10 @@
 
 | 日期格式 | 示例输出 |
 |-----|-----|
-| yyyy年M月d日 | 2025年6月4日 |
-| M月d日 | 6月4日 |
-| yyyy/MM/dd | 2025/06/04 |
-| MM-dd | 06-04 |
-| HH:mm | 14:30 |
+| y年M月d日 | 2025年6月4日 |
 | h:mm a | 2:30 下午 |
-| yyyy年M月d日 HH:mm | 2025年6月4日 14:30 |
-| M月d日 EEEE | 6月4日 星期三 |
-| '今天是' M月d日 | 今天是 6月4日 |
+| M月d日 EEE | 6月4日 周三 |
 | EEEE HH:mm | 星期三 14:30 |
-| yyyy年M月d日 EEEE HH:mm | 2025年6月4日 星期三 14:30 |
+| '今天是' M月d日 | 今天是 6月4日 |
 
 对于更多使用方法，请参考上述提到的[官方文档](https://unicode.org/reports/tr35/tr35-dates.html#Date_Format_Patterns)。
