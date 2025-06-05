@@ -27,7 +27,7 @@ EEE {{["'(⊙_⊙;)'", "'(´-ω-`)'", "'(•̀ᴗ•́)و ̑̑'", "'(¬_¬)'", "
 例子：显示几月几日以及今年的进度。示例输出：`6月5日 (42%)`。
 
 ```
-M月d日 '('{{(() => { const y = new Date().getFullYear(), s = new Date(y, 0, 1), e = new Date(y + 1, 0, 1); return Math.floor((Date.now() - s) / (e - s) * 100) + "%"; })()}}')'
+M月d日 ({{(() => { const y = new Date().getFullYear(), s = new Date(y, 0, 1), e = new Date(y + 1, 0, 1); return Math.floor((Date.now() - s) / (e - s) * 100) + "%"; })()}})
 ```
 
 例子：以进度条形式显示今年的进度。示例输出：`■■■■······ 42%`。
