@@ -1,3 +1,11 @@
+## 系统符号
+
+LunarBar 可使用 [SF Symbols](https://developer.apple.com/sf-symbols/) 作为状态栏图标，填入符号名称即可。
+
+例如，填入 `moon` 来显示一个月亮。
+
+除了使用上述提到的 SF Symbols 官方应用，也可以通过[第三方网站](https://hotpot.ai/free-icons)在线浏览。
+
 ## 自定义日期格式
 
 在 LunarBar 中使用 `自定义格式` 作为状态栏图标时，格式化字符串遵循标准的[日期格式模式](https://unicode.org/reports/tr35/tr35-dates.html#Date_Format_Patterns)，以下是一些例子：
