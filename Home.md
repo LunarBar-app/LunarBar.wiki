@@ -43,15 +43,3 @@ M月d日 ({{(() => { const y = new Date().getFullYear(), s = new Date(y, 0, 1), 
 ```
 {{(() => { const y = new Date().getFullYear(), s = new Date(y, 0, 1), e = new Date(y + 1, 0, 1), p = (Date.now() - s) / (e - s) * 100, f = Math.floor(p / 10); return "■".repeat(f) + "·".repeat(10 - f) + " " + Math.floor(p) + "%"; })()}}
 ```
-
-## 在 macOS Tahoe 尝试新设计
-
-[macOS Tahoe](https://www.apple.com/os/macos/) (Beta) 已开始测试，LunarBar 对于它的支持仍处于早期阶段。
-
-如果您使用 macOS Tahoe 并希望尝试 LunarBar 在新设计下的表现，可以在终端运行以下命令并重启 LunarBar:
-
-```sh
-defaults write app.cyan.lunarbar com.apple.SwiftUI.IgnoreSolariumLinkedOnCheck -bool true
-```
-
-> 在 macOS Tahoe 正式发布之后，上述操作将不再需要。
