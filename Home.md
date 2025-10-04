@@ -43,3 +43,7 @@ M月d日 ({{(() => { const y = new Date().getFullYear(), s = new Date(y, 0, 1), 
 ```
 {{(() => { const y = new Date().getFullYear(), s = new Date(y, 0, 1), e = new Date(y + 1, 0, 1), p = (Date.now() - s) / (e - s) * 100, f = Math.floor(p / 10); return "■".repeat(f) + "·".repeat(10 - f) + " " + Math.floor(p) + "%"; })()}}
 ```
+
+## 计算两天间隔天数
+
+在 LunarBar 中长按两个日期，可以获得两天间隔的天数。
