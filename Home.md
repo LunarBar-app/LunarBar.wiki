@@ -50,7 +50,7 @@ M月d日 ({{(() => { const y = new Date().getFullYear(), s = new Date(y, 0, 1), 
 
 使用左右键切换月份，上下键切换年份，空格键回到当前月份。
 
-LunarBar 本身不支持快捷键打开，但通过快捷指令或聚焦搜索可以轻松做到这一点。
+LunarBar 本身不支持快捷键打开，但通过 [“快捷指令”](https://support.apple.com/zh-cn/guide/shortcuts-mac/apdf22b0444c/mac) 或 [“聚焦”](https://support.apple.com/zh-cn/guide/mac-help/mchlp1008/mac) 搜索可以轻松做到这一点。
 
 ### 计算间隔天数
 
