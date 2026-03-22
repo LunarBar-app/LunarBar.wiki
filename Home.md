@@ -120,3 +120,11 @@ LunarBar 本身不支持快捷键打开，但通过 [“快捷指令”](https:/
 ### 计算间隔天数
 
 在 LunarBar 中长按两个日期，可以获得两天间隔的天数。
+
+### 关闭更新检查
+
+在 Terminal 执行如下命令：
+
+```
+defaults write app.cyan.lunarbar general.disable-updates -bool true
+```
