@@ -123,7 +123,7 @@ LunarBar 本身不支持快捷键打开，但通过 [“快捷指令”](https:/
 
 ### 关闭更新检查
 
-在 Terminal 执行如下命令：
+在终端执行如下命令：
 
 ```
 defaults write app.cyan.lunarbar general.disable-updates -bool true
