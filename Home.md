@@ -58,8 +58,8 @@ LunarBar 还提供了两个内置 JavaScript 函数，用于在自定义日期�
 | --- | --- | --- |
 | `day` | 农历日 | 初五 |
 | `month` | 农历月 | 六月 |
-| `solarTerm` | 节气（当日无节气时返回 `null`） | 芒种 |
-| `festival` | 农历节日（当日无节日时返回 `null`） | 端午节 |
+| `solarTerm` | 节气（当日无节气时返回 `undefined`） | 芒种 |
+| `festival` | 农历节日（当日无节日时返回 `undefined`） | 端午节 |
 
 例子：显示农历日，示例输出：`初五`。
 
@@ -93,7 +93,7 @@ M月d日 {{ `'${lunarInfo('festival') || lunarInfo('solarTerm') || lunarInfo('da
 
 #### `holidayInfo(date?)`
 
-返回当天的节假日状态，`date` 为可选参数，默认使用当前日期。工作日调休返回 `上班`，法定假日返回 `休假`，普通日期返回 `null`。
+返回当天的节假日状态，`date` 为可选参数，默认使用当前日期。工作日调休返回 `上班`，法定假日返回 `休假`，普通日期返回 `undefined`。
 
 例子：显示节假日状态，示例输出：`休假` 或 `上班`。
 
@@ -107,7 +107,7 @@ M月d日 {{ `'${lunarInfo('festival') || lunarInfo('solarTerm') || lunarInfo('da
 {{ `'${lunarInfo('festival') || lunarInfo('solarTerm') || lunarInfo('day')}${holidayInfo() ? ` ${holidayInfo()}` : ''}'` }}
 ```
 
-请注意，`lunarInfo` 和 `holidayInfo` 在无数据时返回 `null`，请使用 `||` 运算符提供默认值。
+请注意，`lunarInfo` 和 `holidayInfo` 在无数据时返回 `undefined`，请使用 `||` 运算符提供默认值。
 
 ## 使用小技巧
 
